@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "oreexpanson:titanium_ingot"
+    },
+    "A": {
+      "item": "minecraft:apple"
+    }
+  },
+  "pattern": [
+    "III",
+    "AAA",
+    "AAA"
+  ],
+  "result": {
+    "count": 6,
+    "id": "oreexpanson:canned_titaniumapple"
+  }
+}

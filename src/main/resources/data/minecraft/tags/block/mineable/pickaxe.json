@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "oreexpanson:titanium_block",
+    "oreexpanson:raw_titanium_block",
+    "oreexpanson:titanium_ore",
+    "oreexpanson:titanium_deepslate_ore"
+  ]
+}

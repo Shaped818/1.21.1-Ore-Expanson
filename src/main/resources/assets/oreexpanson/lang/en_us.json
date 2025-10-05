@@ -1,0 +1,22 @@
+{
+  "item.oreexpanson.titanium_ingot": "Titanium Ingot",
+  "item.oreexpanson.raw_titanium": "Raw Titanium",
+
+
+  "item.oreexpanson.chisel": "Titanium Chisel",
+  "item.oreexpanson.sledge": "Titanium Sledge",
+  "item.oreexpanson.canned_titaniumapple": "Canned Titanium Apple",
+  "item.oreexpanson.compressed_coal": "Compressed Coal",
+
+
+  "block.oreexpanson.titanium_block": "Block of Titanium",
+  "block.oreexpanson.raw_titanium_block": "Block of Raw Titanium",
+  "block.oreexpanson.titanium_ore": "Titanium Ore",
+  "block.oreexpanson.titanium_deepslate_ore": "Titanium Deepslate Ore",
+
+  "block.oreexpanson.magic_block": "Phase Shift Block",
+
+
+  "creavtivetab.oreexpanson.titanium_items": "Titanium Items",
+  "creavtivetab.oreexpanson.titanium_blocks": "Titanium Blocks"
+}
